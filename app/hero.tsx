@@ -22,7 +22,7 @@ const AVATAR = ASSET + "ca8093996e970200cbcf8bde8744175e52da5a79.png";
 const BADGE = ASSET + "6a7de4fbe9c9e2315040607320a9ff5e93117bf4.png";
 const PANEL1_DECO = ASSET + "6736cbe6e26afa2cd7c04a91892a79f7640785b5.png";
 const PANEL3_PEOPLE = ASSET + "30e8f38d1f993c357a3be2721557fc899d5640fc.png";
-const PRODUCT = "/eliasb-bottle.png"; // spec product image with the bottle label changed to EliasB
+const PRODUCT = `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/eliasb-bottle.png`; // spec product image with the bottle label changed to EliasB
 
 const NAV = ["About", "Products", "Promotions", "Contact"];
 
